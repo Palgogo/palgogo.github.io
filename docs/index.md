@@ -1,6 +1,11 @@
 # Palgogo
 
-Backend engineer focused on reliable systems, clear communication, and practical architecture.
+My name is Pavel.
+Change one letter, and it becomes *pave*.
+
+That feels like the right metaphor for this blog: learning in public, building systems, and paving the way to better engineering, clearer thinking, and new opportunities.
+
+I’m a backend engineer focused on reliable systems, clear communication, and practical architecture.
 
 This site is a simple home for:
 

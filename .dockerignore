@@ -1,0 +1,10 @@
+.git
+.github
+.venv
+__pycache__
+docs
+mkdocs.yml
+requirements.txt
+MAINTAINER-SETUP.md
+Dockerfile
+.dockerignore
