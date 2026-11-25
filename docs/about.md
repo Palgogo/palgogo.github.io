@@ -1,11 +1,21 @@
 # About
 
-Hi, I am Palgogo.
+I'm Pavel, a backend engineer. I build and operate services on the JVM, mostly Java and Kotlin with Spring, and I'm looking for Senior backend roles.
 
-I work on backend and distributed systems with a focus on:
+## What I work on
 
-- Java and Spring services
-- databases, messaging, and consistency tradeoffs
-- observability and production reliability
+- **Services:** Java and Kotlin with Spring, designed around clear boundaries and failure modes.
+- **Messaging:** Kafka and event-driven designs, including delivery guarantees, ordering, and idempotent consumers.
+- **Data:** relational databases and the consistency tradeoffs between them and messaging.
+- **Observability:** logs, metrics, and traces that answer production questions quickly.
+- **Platform and developer experience:** paved paths, sensible defaults, and less cognitive load for the teams shipping on top.
 
-This site is intentionally lightweight. I use it to share practical notes, project snapshots, and ideas I want to refine over time.
+## How I work
+
+I prefer simple designs I can explain and operate over clever ones. I treat production behavior as part of the design, write things down, and try to leave systems easier to run than I found them.
+
+## This site
+
+A small, living collection of [notes](notes/index.md) and [projects](projects.md). Some pages are more finished than others, and I revise them as my thinking changes.
+
+Want to talk? See [Contact](contact.md).

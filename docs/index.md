@@ -1,18 +1,18 @@
 # Palgogo
 
-My name is Pavel.
-Change one letter, and it becomes *pave*.
+My name is Pavel. Change one letter and it becomes *pave*.
 
-That feels like the right metaphor for this blog: learning in public, building systems, and paving the way to better engineering, clearer thinking, and new opportunities.
+That's the metaphor for this blog: learning in public, building systems, and paving a road toward better engineering and clearer thinking.
 
-I’m a backend engineer focused on reliable systems, clear communication, and practical architecture.
+I'm a backend engineer focused on reliable systems, clear communication, and practical architecture.
 
-This site is a simple home for:
+Here you'll find:
 
 - short [notes](notes/index.md) from real engineering work
-- selected projects and experiments
-- useful links and ways to connect
+- [projects](projects.md) and experiments
+- ways to [get in touch](contact.md)
 
 !!! tip "Start here"
-    New note: [What a Platform Team Actually Buys You](notes/what-a-platform-team-buys-you.md) —
-    a backend engineer's view of where developer experience actually pays off.
+    Read the latest in [Notes](notes/index.md). If you only read one, make it
+    [What a Platform Team Actually Buys You](notes/what-a-platform-team-buys-you.md),
+    a backend engineer's view of where developer experience pays off.
