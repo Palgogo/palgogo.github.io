@@ -1,0 +1,42 @@
+---
+import { getEntry, render } from "astro:content";
+import { getRelativeLocaleUrl } from "astro:i18n";
+import Layout from "@/layouts/Layout.astro";
+import Header from "@/components/Header.astro";
+import Footer from "@/components/Footer.astro";
+import config from "@/config";
+
+const page = await getEntry("pages", "home");
+if (!page) throw new Error("Missing src/content/pages/home.md");
+const { Content } = await render(page);
+const homePath = getRelativeLocaleUrl(
+  Astro.currentLocale ?? config.site.lang,
+  ""
+);
+---
+
+<Layout>
+  <Header />
+  <main
+    id="main-content"
+    data-layout="index"
+    data-home-path={homePath}
+    data-pagefind-body
+    class="app-layout my-1 pt-8 pb-6"
+  >
+    <article class="app-prose max-w-app">
+      <Content />
+    </article>
+  </main>
+  <Footer />
+</Layout>
+
+<script>
+  document.addEventListener("astro:page-load", () => {
+    const indexLayout = (document.querySelector("#main-content") as HTMLElement)
+      ?.dataset?.layout;
+    if (indexLayout === "index") {
+      sessionStorage.removeItem("backUrl");
+    }
+  });
+</script>

@@ -1,8 +1,8 @@
 FROM nginx:1.29-alpine
 
-# The static site is produced by `mkdocs build` in CI and lands in ./site.
+# The static site is produced by `pnpm run build` in CI and lands in ./dist.
 # This image only serves that build output.
-COPY site/ /usr/share/nginx/html/
+COPY dist/ /usr/share/nginx/html/
 
 EXPOSE 80
 
