@@ -1,0 +1,35 @@
+---
+import { getCollection } from "astro:content";
+import Layout from "@/layouts/Layout.astro";
+import Header from "@/components/Header.astro";
+import Footer from "@/components/Footer.astro";
+import Main from "@/components/Main.astro";
+import Card from "@/components/Card.astro";
+import { getSortedPosts } from "@/utils/getSortedPosts";
+import { slugifyStr } from "@/utils/slugify";
+import config from "@/config";
+
+export async function getStaticPaths() {
+  const posts = getSortedPosts(await getCollection("posts"));
+  const tags = new Set(posts.flatMap(p => p.data.tags.map(slugifyStr)));
+  return [...tags].map(tag => ({
+    params: { tag },
+    props: {
+      posts: posts.filter(p => p.data.tags.map(slugifyStr).includes(tag)),
+    },
+  }));
+}
+
+const { tag } = Astro.params;
+const { posts } = Astro.props;
+---
+
+<Layout title={`#${tag} | ${config.site.title}`}>
+  <Header />
+  <Main pageTitle={`#${tag}`} class="mt-8">
+    <ul>
+      {posts.map(post => <Card {...post} />)}
+    </ul>
+  </Main>
+  <Footer />
+</Layout>

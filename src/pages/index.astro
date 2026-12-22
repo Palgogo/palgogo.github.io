@@ -1,14 +1,17 @@
 ---
-import { getEntry, render } from "astro:content";
+import { getCollection, getEntry, render } from "astro:content";
 import { getRelativeLocaleUrl } from "astro:i18n";
 import Layout from "@/layouts/Layout.astro";
 import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
+import Card from "@/components/Card.astro";
+import { getSortedPosts } from "@/utils/getSortedPosts";
 import config from "@/config";
 
 const page = await getEntry("pages", "home");
 if (!page) throw new Error("Missing src/content/pages/home.md");
 const { Content } = await render(page);
+const notes = getSortedPosts(await getCollection("posts")).slice(0, 5);
 const homePath = getRelativeLocaleUrl(
   Astro.currentLocale ?? config.site.lang,
   ""
@@ -27,6 +30,14 @@ const homePath = getRelativeLocaleUrl(
     <article class="app-prose max-w-app">
       <Content />
     </article>
+    <section class="border-border mt-10 border-t pt-8">
+      <h2 class="text-muted-foreground text-sm font-semibold uppercase">
+        Latest notes
+      </h2>
+      <ul>
+        {notes.map(note => <Card variant="h3" {...note} />)}
+      </ul>
+    </section>
   </main>
   <Footer />
 </Layout>

@@ -15,8 +15,3 @@ Here you'll find:
 - short [notes](/notes/) from real engineering work
 - [projects](/projects/) and experiments
 - ways to [get in touch](/contact/)
-
-> [!tip] Start here
-> Read the latest in [Notes](/notes/). If you only read one, make it
-> [What a Platform Team Actually Buys You](/notes/what-a-platform-team-buys-you/),
-> a backend engineer's view of where developer experience pays off.

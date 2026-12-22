@@ -2,30 +2,25 @@
 import type { CollectionEntry } from "astro:content";
 import { getPostUrl } from "@/utils/getPostPaths";
 import { toTransitionName } from "@/utils/toTransitionName";
-import Datetime from "./Datetime.astro";
+import PostMeta from "./PostMeta.astro";
 
 type Props = {
   variant?: "h2" | "h3";
 } & CollectionEntry<"posts">;
 
-const { variant: Heading = "h2", id, data, filePath } = Astro.props;
-
-const { title, description, ...props } = data;
+const { variant: Heading = "h2", ...post } = Astro.props;
+const { id, data, filePath } = post;
 ---
 
-<li class="my-6">
+<li class="border-border border-b py-6 last:border-b-0">
   <a
     href={getPostUrl(id, filePath, Astro.currentLocale)}
-    class:list={[
-      "text-accent inline-block text-lg font-medium",
-      "decoration-dashed underline-offset-4 hover:underline",
-      "focus-visible:no-underline focus-visible:underline-offset-0",
-    ]}
+    class="hover:text-accent inline-block text-xl font-semibold tracking-tight"
   >
-    <Heading transition:name={toTransitionName(id)}>
-      {title}
-    </Heading>
+    <Heading transition:name={toTransitionName(id)}>{data.title}</Heading>
   </a>
-  <Datetime {...props} />
-  <p>{description}</p>
+  <p class="font-reading text-muted-foreground mt-1 mb-2 text-lg">
+    {data.description}
+  </p>
+  <PostMeta {post} />
 </li>

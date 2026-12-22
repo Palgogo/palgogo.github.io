@@ -2,6 +2,7 @@
 title: What a Platform Team Actually Buys You
 description: A backend engineer's view of golden paths, self-service, and where developer experience actually pays off.
 pubDatetime: 2026-07-04T11:54:00Z
+tags: [platform-engineering, devex]
 ---
 
 I spent most of my career on the other side of this — a backend engineer shipping
