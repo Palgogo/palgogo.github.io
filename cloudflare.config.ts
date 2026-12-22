@@ -9,6 +9,7 @@ export default defineConfig({
       htmlHandling: "auto-trailing-slash",
       notFoundHandling: "404-page",
     },
+    domains: ["blog.palgogo.com"],
     workersDev: true,
   },
 });
