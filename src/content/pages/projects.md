@@ -6,7 +6,7 @@ There are no project write-ups here yet. I'd rather leave this page short than p
 
 ## What exists today
 
-- **This site.** An [Astro](https://astro.build/) blog with the [AstroPaper](https://github.com/satnaing/astro-paper) theme, built and published through GitHub Actions. Source: [Palgogo/palgogo.github.io](https://github.com/Palgogo/palgogo.github.io).
+- **This site.** An [Astro](https://astro.build/) blog with the [AstroPaper](https://github.com/satnaing/astro-paper) theme, hosted on Cloudflare Workers. Source: [Palgogo/palgogo.github.io](https://github.com/Palgogo/palgogo.github.io).
 - **Notes.** Written work on backend and platform engineering lives in [Notes](/notes/). The first is [What a Platform Team Actually Buys You](/notes/what-a-platform-team-buys-you/).
 
 ## Planned

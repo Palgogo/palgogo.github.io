@@ -3,3 +3,5 @@ packages: ["."]
 allowBuilds:
   esbuild: true
   sharp: true
+  # only needed by `cf dev`, which this static site does not use
+  workerd: false
